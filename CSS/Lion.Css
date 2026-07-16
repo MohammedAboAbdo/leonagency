@@ -1,0 +1,473 @@
+ /* <weight>: Use a value from 100 to 900
+<uniquifier>: Use a unique and descriptive class name */
+
+
+/* .work-sans-<uniquifier> {
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+} */
+:root{
+    --main-color: #10cab7;
+    --secondary-color: #2c4755;
+    --section-padding: 60px;
+    --section-background: #f6f6f6;
+    --main-duration: 0.5s;
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0px;
+}
+body{
+    font-family: "Work Sans", sans-serif;
+    /* font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal; */
+    margin: 0px;
+}
+
+.continer{
+    padding: 10px 30px;
+    margin: auto;
+
+}
+/* nav start  */
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+a{
+    display: block;
+    text-decoration: none;
+    color: var(--secondary-color);
+    transition-duration: var(--main-duration,0.5s);
+}
+.logo{
+    width: 20px;
+    height: 20px;
+    border: solid var(--main-color) 3px;
+    border-radius: 50%;
+    position: relative;
+}
+.logo::before{
+    content: "";
+    width: 2px;
+    height: 20px;
+    background-color: var(--secondary-color);
+    position: absolute;
+    left: -7px;
+    transform: translateY(-2.5px);
+}
+.ul-list {
+    display: flex;
+    flex-wrap: wrap;
+    width: 20px;
+    height: 14px;
+    align-content: space-around;
+    justify-content: flex-end;
+    position: relative;
+}
+.ul-list span{
+    flex-basis: 100%;
+    height: 1.5px;
+    background-color: black;
+    display: block;
+}
+.ul-list span.special{
+    flex-basis: 70%;
+    transition-duration: var(--main-duration , 0.5s);
+
+}
+
+.ul-list:hover span.special{
+    flex-basis: 100%;
+}
+
+.ul-list ul{
+    display: none;
+    position: absolute;
+    background-color: #f6f6f6;
+    list-style: none;
+    margin: 0px;
+    right: 2px;
+    top: 28px;
+    padding: 0px;
+}
+
+.ul-list ul li:not(li.special){
+    border-bottom: solid 1px #ddd;
+}
+
+.ul-list ul li a{
+    padding: 5px;
+    padding: 5px 30px 5px 3px;
+}
+.ul-list ul li:hover a{
+    width: 100%;
+    display: inline-block;
+    transform: translateX(5px);
+}
+
+.ul-list ul::after{
+    content: "";
+    width: 0px;
+    height: 0px;
+    border-bottom: solid #f6f6f6 10px;
+    border-left: solid transparent 10px;
+    border-right: solid transparent 10px;
+    border-top: solid transparent 10px;
+    top: -20px;
+    right: 0px;
+    display: block;
+    position: absolute;
+}
+
+.ul-list:hover ul{
+ display: block;
+}
+
+
+/* nave end */
+
+/* hello-side */
+
+.hello-side{
+    background-image: url(../Image/Hello.jpg);
+    background-size: cover;
+    height: 100vh;
+    width: 100%;
+    align-content: center;
+}
+.hello-side div{
+    margin: auto;
+    text-align: center;
+    align-content: center;
+    font-size: medium;
+}
+.hello-side div h1{
+    color: var(--main-color);
+    font-size: 3em;
+}
+.hello-side div p{
+    color: var(--secondary-color);
+    font-weight: 600;
+    padding: 0px 30px;
+}
+
+/* end hello-side */
+
+/* definition side */
+.definition {
+
+    background-color: var(--section-background);
+}
+.definition .continer{
+    display: flex;
+    /* width: 100%; */
+    flex-wrap: wrap;
+}
+.definition .continer div{
+    flex-basis: calc(100%);
+    text-align: center;
+    padding: 20px 0px;
+}
+.definition .continer div i{
+    padding: 10px 0px;
+    flex-basis: calc(100%);
+    color: var(--main-color);
+    width: 30px;
+    font-size: xx-large;
+}
+.definition .continer div h3{
+    padding: 10px 0px;
+    
+}
+.definition .continer div p{
+    max-width: 300px;
+    margin: auto;
+}
+
+/* Services side */
+
+.Services .continer {
+    display: flex;
+    /* width: 100%; */
+    flex-wrap: wrap;
+}
+.Services .continer div{
+    flex-basis: calc(100%);
+    text-align: center;
+    padding: 20px 5px;
+}
+.Services .continer div.Services-head{
+    flex-basis: calc(100%);
+    text-align: center;
+    padding: 20px 0px;
+}
+.Services .continer div.Services-head h2{
+    color: #ebeced;
+    font-size: 60px;
+    text-align: center;
+    font-weight: 800;
+    letter-spacing: -3px;
+    margin: 0;
+}
+.Services .continer div.Services-head p{
+    margin: -30px 0 0;
+    font-size: 20px;
+    text-align: center;
+    color: #797979;
+}
+.Services .continer div i{
+    padding: 10px 0px;
+    flex-basis: calc(100%);
+    color: var(--main-color);
+    width: 30px;
+    font-size: xx-large;
+}
+.Services .continer div h3{
+    text-align: center;
+    font-weight: 800;
+}
+
+
+.Services .continer div p{
+    color: #444;
+    font-weight: 300;
+    line-height: 1.6;
+}
+.Services .continer div p:not(p:nth-child(1)){
+    margin: auto;
+    max-width: 350px;
+}
+/* Portfolio side */
+
+.Portfolio {
+    background-color: var(--section-background);
+}
+.Portfolio .continer{
+    display: flex;
+    /* width: 100%; */
+    flex-wrap: wrap;
+}
+.Portfolio .continer div:not(div:nth-child(1)){
+    flex-basis: calc(100%);
+    text-align: center;
+    background-color: white;
+    margin: 5px;
+    width: 300px;
+    height: fit-content;
+}
+.Portfolio .continer div.Portfolio-head{
+    flex-basis: calc(100%);
+    text-align: center;
+    padding: 20px 0px;
+}
+.Portfolio .continer div.Portfolio-head h2{
+    color: #ebeced;
+    font-size: 60px;
+    text-align: center;
+    font-weight: 800;
+    letter-spacing: -3px;
+    margin: 0;
+}
+.Portfolio .continer div.Portfolio-head p{
+    margin: -30px 0 0;
+    font-size: 20px;
+    text-align: center;
+    color: #797979;
+}
+.Portfolio .continer div img{
+    padding: 0px;
+    margin: 0px;
+    width: 100%;
+    height: 60%;
+}
+.Portfolio .continer div h3{
+    text-align: center;
+    font-weight: 800;
+}
+
+.Portfolio .continer div p{
+    color: #444;
+    font-weight: 300;
+    line-height: 1.6;
+}
+/* About side */
+
+.About .continer{
+    display: flex;
+    /* width: 100%; */
+    flex-direction: column;
+}
+
+.About .continer div {
+    flex-basis: calc(100%);
+    text-align: center;
+    justify-content: center;
+    padding: 20px 0px;
+}
+.About .continer div.About-head{
+    flex-basis: calc(100%);
+    text-align: center;
+    padding: 20px 0px;
+}
+.About .continer div.About-head h2{
+    color: #ebeced;
+    font-size: 60px;
+    text-align: center;
+    font-weight: 800;
+    letter-spacing: -3px;
+    margin: 0;
+}
+.About .continer div.About-head p{
+    margin: -30px 0 0;
+    font-size: 20px;
+    text-align: center;
+    color: #797979;
+}
+.About .continer div img{
+    padding: 0px;
+    margin: 0px;
+    width: 50%;
+    height: auto;
+}
+
+.About .continer div:nth-last-child(2){
+    font-weight: bold;
+    line-height: 2;
+    margin-bottom: 50px;
+}
+.About .continer div:nth-last-child(2)::after{
+    content: "";
+    width: 60%;
+    height: 1.5px;
+    background-color: var(--main-color);
+    display: inline-block;
+}
+.About .continer div:nth-last-child(1){
+    line-height: 2;
+    color: #777;
+}
+/* Contact side */
+
+.Contact {
+    background-color: var(--section-background);
+}
+.Contact .continer{
+    display: flex;
+    /* width: 100%; */
+    flex-direction: column;
+}
+
+.Contact .continer div{
+    flex-basis: calc(100%);
+    text-align: center;
+    justify-content: center;
+    padding: 20px 0px;
+}
+
+.Contact .continer div.Contact-head{
+    flex-basis: calc(100%);
+    text-align: center;
+    padding: 20px 0px;
+}
+.Contact .continer div.Contact-head h2{
+    color: #ebeced;
+    font-size: 60px;
+    text-align: center;
+    font-weight: 800;
+    letter-spacing: -3px;
+    margin: 0;
+}
+.Contact .continer div.Contact-head p{
+    margin: -30px 0 0;
+    font-size: 20px;
+    text-align: center;
+    color: #797979;
+}
+.Contact .continer div:nth-child(2) p:nth-child(1) {
+    font-size: 25px;
+    font-weight: 800;
+    color: var(--secondary-color);
+    letter-spacing: -2px;
+    margin-bottom: 15px;
+}
+.Contact .continer div:nth-child(2) p:nth-child(2) {
+    font-size: 25px;
+    display: block;
+    font-weight: 800;
+    color: var(--main-color);
+    text-decoration: none;
+    margin-bottom: 15px;
+}
+
+/* footer */
+
+.footer {
+    background-color: var(--secondary-color);
+
+}
+.footer .continer{
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 30px 10px;
+    text-align: center;
+    font-size: 18px;
+}
+.footer .continer span{
+    color: var(--main-color);
+
+}
+/* @media (min-width: 601px) {
+    .Portfolio div:not(div:nth-child(1)) {
+        flex-basis: calc((100% - 20px) / 2);
+    }
+} */
+
+@media (min-width: 768px) {
+    .definition .continer div {
+        flex-basis: calc(100% / 2);
+        justify-content: center;
+    }
+    .definition .continer div:nth-last-child(1) {
+        flex-basis: calc(1000% );
+    }
+    .Services .continer div:not(div:nth-child(1)) {
+        flex-basis: calc(100% / 2);
+        justify-content: center;
+    }
+    .continer{
+       width: 600px ;
+    }
+
+
+}
+@media (min-width: 992px) {
+    .definition .continer div {
+        flex-basis: calc(100% / 3);
+        justify-content: center;
+    }
+    .definition .continer div:nth-last-child(1) {
+        flex-basis: calc(100% / 3);
+    }
+    .Portfolio .continer div:not(div:nth-child(1)){
+        flex-basis: calc((100% - 20px) /2);
+    }
+    .About .continer div img{
+        width: 35%;
+    }
+    .continer{
+       width: 800px ;
+    }
+
+}
+@media (min-width: 1200px) {
+    .continer{
+       width: 1000px ;
+    }
+
+}
